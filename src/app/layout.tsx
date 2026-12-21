@@ -1,27 +1,34 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Onest, Wix_Madefor_Display } from "next/font/google";
 import { Header, Footer } from "@/widgets";
 import { cn } from "@/shared/api/utils";
 import { QueryProvider } from "@/shared/api/query-provider";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server"; 
+import { getMessages } from "next-intl/server";
 
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Uchkun",
-  description: "Надежное производство во благо Кыргызстана",
+  title: "BBA",
+  description: "Объединяем предпринимателей Баткенской области, защищаем их интересы и помогаем бизнесу расти",
   icons: {
-    icon: "#",
+    icon: '../../public/icon.svg',
   },
 };
 
-const inter = Inter({
+const onest = Onest({
   subsets: ["latin", "cyrillic"],
-  variable: "--font-inter",
+  weight: ["400", "500", "600"],
+  variable: "--font-onest",
 });
 
-export default async function RootLayout({ 
+const wixMadeforDisplay = Wix_Madefor_Display({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400"],
+  variable: "--font-wix-madefor-display",
+});
+
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
@@ -33,7 +40,8 @@ export default async function RootLayout({
       lang="ru"
       className={cn(
         "h-full antialiased",
-        inter.variable
+        onest.variable,
+        wixMadeforDisplay.variable
       )}
     >
       <body className="flex flex-col">

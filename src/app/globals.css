@@ -1,29 +1,40 @@
 @import "tailwindcss";
 
 @theme {
-  --color-custom-primary: #00249C;
-  --color-custom-secondary: #CB9A42;
-  --color-custom-info: #B0C4DE;
-  --color-custom-success: #27AE60;
-  --color-custom-warning: #F2B65C;
-  --color-custom-error: #F04548;
-  --color-custom-blue: #000000;
-  --color-custom-blue2: #1D1D1D;
-  --color-custom-blue3: #282828;
-  --color-custom-grayBlue: #FFFFFF;
-  --color-custom-gray1: #999999;
-  --color-custom-gray2: #E0E0E0;
-  --color-custom-gray3: #E6E8EB;
-  --color-custom-gray4: #F2F4F7;
+  /* Основные цвета */
+  --color-orange: #FF8A1F;
+  --color-ink: #1C1D36;
+  --color-blue: #2D3057;
+  --color-white: #FFFFFF;
+  --color-surface-light: #EEF0F8;
+  --color-ink-muted: #4A4C6E;
 
+  /* Состояния кнопок */
+  --color-orange-hover: #FF9A3D;
+  --color-orange-pressed: #E67510;
+  --color-ink-hover: #2B2D52;
+  --color-ink-pressed: #0F1022;
+  --color-blue-hover: #3B4070;
+  --color-blue-pressed: #1F2140;
 
-    --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* Дополнительные цвета */
+  --color-white-hover: #F1F2F9;
+  --color-white-pressed: #E2E4F0;
+  --color-blue-tint: #E9EAF3;
+  --color-blue-tint-pressed: #D4D6E7;
+  --color-white-on-blue-hover: #ECEDF5;
+  --color-white-on-blue-pressed: #DADCEB;
+  --color-disabled-bg: #E7E8EF;
+  --color-disabled-text: #9A9CB5;
 
+  /* Шрифты */
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+  --font-display: var(--font-wix-madefor-display), var(--font-onest), system-ui, sans-serif;
 }
 
 @utility container {
   width: 100%;
-  max-width: 1480px;
+  max-width: 1440px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 1rem;
@@ -53,12 +64,19 @@
 
   body {
     min-height: 100%;
-    background-color: #fdf2f4;
-    color: #2d2325;
+    background-color: var(--color-white);
+    color: var(--color-ink);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
   }
 
   a {
@@ -70,6 +88,6 @@
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #fdf2f4;
+    background: var(--color-surface-light);
   }
 }
