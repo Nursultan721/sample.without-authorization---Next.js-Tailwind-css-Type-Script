@@ -1,7 +1,7 @@
 import React from 'react'
 
 export const Bid = () => {
-  return (
+  return (     
     <div>Bid</div>
   )
 }
