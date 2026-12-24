@@ -1,2 +1,5 @@
 export {Header} from './header/Header'
 export {Footer} from './footer/Footer'
+export {Bid} from './association-sections/ui/Bid'
+export {Hero} from './association-sections/ui/Hero'
+export {WhyJoin} from './association-sections/ui/WhyJoin'
