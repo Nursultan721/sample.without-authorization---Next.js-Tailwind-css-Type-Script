@@ -1,5 +1,29 @@
 {
   "home": {
     "banner": "Reliable production for the benefit of Kyrgyzstan"
+  },
+  "site": {
+    "name": "Batken Business Association",
+    "navigation": "Navigation",
+    "about": "About us",
+    "participants": "Members",
+    "news": "News",
+    "services": "Services",
+    "investors": "For investors",
+    "contacts": "Contacts",
+    "join": "Join",
+    "joinLong": "Join the association",
+    "joinBanner": {
+      "title": "Become part of\nBatken’s business community",
+      "description": "Join us to make your voice heard and introduce your business to partners and investors.",
+      "timing": "Apply in 5 minutes. Get a decision within 5 business days.",
+      "action": "Apply now"
+    },
+    "open": "Open menu",
+    "close": "Close menu",
+    "language": "Choose language",
+    "socials": "Social media",
+    "address": "10 Nurgazieva St, Batken",
+    "privacy": "Privacy policy"
   }
 }
